@@ -15,8 +15,9 @@ Estudiante de **Ciencias de Datos e Inteligencia Artificial** en la **Escuela Su
 
 ### 📌 Proyectos Destacados
 
-* **[FocusFlow](https://github.com/laurajacomesoto-creator/FocusFlow):** Aplicación de escritorio orientada a la productividad, gestión del tiempo y bienestar personal, desarrollada en Java bajo los principios de Programación Orientada a Objetos (POO) y arquitectura MVC.
-* **[Kallpa-Agrobyte-2026](https://github.com/laurajacomesoto-creator/Kallpa-Agrobyte-2026):** Proyecto desarrollado en el marco de la hackathon NASA Space Apps Challenge.
+- **[Proyecto-Clustering-INEC-2022](https://github.com/laurajacomesoto-creator/Proyecto-Clustering-INEC-2022)**: Segmentación con K-Means de más de 250.000 registros de nacidos vivos y defunciones fetales del INEC (Ecuador, 2022). Incluye limpieza de datos con Pandas, escalado de variables, método del codo y recomendaciones de salud pública para el Ministerio de Salud. *(Python, Pandas, Scikit-Learn, Seaborn)*
+- **[Kallpa-Agrobyte-2026](https://github.com/laurajacomesoto-creator/Kallpa-AgroByte-2026)**: Proyecto desarrollado en equipo en el marco de la hackathon NASA Space Apps Challenge 2026.
+- **[FocusFlow](https://github.com/laurajacomesoto-creator/FocusFlow)**: Aplicación de escritorio orientada a la productividad, gestión del tiempo y bienestar personal, desarrollada en Java bajo los principios de Programación Orientada a Objetos (POO) y arquitectura MVC.
 
 ---
 
